@@ -2,7 +2,7 @@
 
 🇬🇧 [English](README.md) · 🇧🇷 [Português](README.pt-BR.md) · 🇪🇸 **Español**
 
-**[Descargar gratis en itch.io](https://kkyqr.itch.io/scitizia-nature-64)** (donación opcional)
+**[Descarga gratuita](https://kkyqr.itch.io/scitizia-nature-64)** (donación opcional)
 
 **Scitizia Nature 64** (Scitizia: natureza 64 bits) es una colección gratuita de **57 modelos low poly de naturaleza y borde de carretera**, con el aspecto retro de las consolas de 64 bits: 11 árboles (pinos, frondosos, ipê, palmera, bananero, cactus, árbol seco), 10 arbustos, matas, juncos y rocas (también con nieve), 12 construcciones de granja y carretera, 7 piezas de carretera (pórticos de salida y llegada, tres puentes, una presa y un muro de contención), 12 construcciones de aldea, montaña y selva y 5 piezas de túnel y ferrocarril. Son los modelos del mundo abierto del juego Kaltror Rally.
 
