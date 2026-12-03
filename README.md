@@ -1,153 +1,151 @@
-# Scitizia: 57 árvores, pedras, construções de sítio, vilarejo e montanha, pontes e pórticos low poly em glTF/GLB com visual retrô de 64 bits
+# Scitizia: 57 low poly trees, rocks, farm, village and mountain buildings, bridges and gantries in glTF/GLB with a retro 64-bit look
 
-🇧🇷 Português · **🇬🇧 [Read in English](README.en.md)**
+🇬🇧 English · 🇧🇷 [Português](README.pt-BR.md) · 🇪🇸 [Español](README.es.md)
 
-![Mosaico com os 57 modelos low poly de natureza e beira de estrada: pinheiros, árvores folhosas, ipê amarelo, palmeira, bananeira, cacto, arbustos, capim, juncos, pedras, casinhas de sítio, celeiro, caixa-d'água, porteira, poste de madeira, placas de advertência, silos, cata-vento, cabana de campo, pórticos de largada e chegada, pontes de concreto, de madeira e de pedra, barragem, muro de contenção, armazém e bar de fachada falsa, casa e celeiro velhos, torre d'água de madeira, cabanas de montanha, abrigos de pedra, ruína de pedra, cabana de palha e posto avançado](docs/natureza-low-poly-64-bits.jpg)
+![Mosaic with the 57 low poly nature and roadside models: pines, broadleaf trees, yellow ipê, palm tree, banana plant, cactus, bushes, grass, reeds, rocks, small farmhouses, barn, water tank, farm gate, wooden pole, warning signs, silos, windmill, country cabin, start and finish gantries, concrete, wooden and stone bridges, dam, retaining wall, false-front general store and bar, old house and barn, wooden water tower, mountain cabins, stone shelters, stone ruin, thatched hut and lookout post](docs/natureza-low-poly-64-bits.jpg)
 
-**Scitizia: natureza 64 bits** é uma coleção gratuita de natureza e beira de estrada em baixo polígono (low poly), com o visual retrô dos consoles de 64 bits, pronta para jogos de corrida e de mundo aberto em tempo real: **11 árvores** (pinheiros, folhosas, ipê, palmeira, bananeira, cacto, árvore seca), **10 arbustos, touceiras de capim, juncos e pedras** (também com neve), **12 construções de sítio e de beira de estrada** (casinhas, celeiro, caixa-d'água, porteira, poste, placas de ponte e de vau, silo e par de silos, cata-vento de fazenda e cabana de campo), **7 peças de estrada** (pórticos de largada e chegada, pontes de concreto, de madeira e de pedra em arco, a barragem de uma represa e um muro de contenção de pedra), **5 peças de túnel e ferrovia** (boca de túnel na rocha, módulos de trilho com dormentes de madeira e de concreto, sinal de passagem de nível com cruz de santo andré e poste de telégrafo) e **12 construções de vilarejo, montanha e mata** (armazém e bar de madeira de fachada falsa, casa e celeiro de tábuas desbotadas, torre d'água de madeira, cabanas de montanha com e sem neve, abrigos de pedra, ruína de pedra com musgo, cabana de palha e posto avançado sobre palafitas). São 57 arquivos glTF 2.0 binários (`.glb`) de 3,1 a 608,1 KB, com 12 a 4.650 triângulos (a maioria abaixo de 200, feitos para milhares de cópias instanciadas), cor por vértice com sombreado assado e texturas de 64×64 px. Os modelos são os mesmos do mundo aberto e dos estágios do jogo **Scitizia Rally Championship**, montados pelo próprio código do jogo.
+**Scitizia: 64-bit nature** is a free collection of low poly nature and roadside models with the retro look of 64-bit consoles, ready for real-time racing and open-world games: **11 trees** (pines, broadleaf trees, ipê, palm tree, banana plant, cactus, dead tree), **10 bushes, grass tufts, reeds and rocks** (some with snow), **12 farm and roadside buildings** (small farmhouses, barn, water tank, farm gate, pole, bridge and ford signs, silo and pair of silos, farm windmill and country cabin), **7 road pieces** (start and finish gantries, concrete, wooden and stone arch bridges, the wall of a reservoir dam and a stone retaining wall), **5 tunnel and railway pieces** (rock tunnel portal, track modules with wooden and concrete sleepers, level crossing signal with a saltire cross and telegraph pole) and **12 village, mountain and jungle buildings** (false-front wooden general store and bar, house and barn of weathered boards, wooden water tower, mountain cabins with and without snow, stone shelters, mossy stone ruin, thatched hut and stilt lookout post). There are 57 binary glTF 2.0 files (`.glb`) from 3.1 to 608.1 KB, with 12 to 4,650 triangles (most under 200, made for thousands of instanced copies), vertex colors with baked shading and 64×64 px textures. The models are the same ones used in the open world and stages of the game **Scitizia Rally Championship**, assembled by the game's own code.
 
-**English summary:** Scitizia 64-bit nature is a free pack of 57 low-poly nature and roadside models with a retro 64-bit console look: 11 trees (pines, broadleaf trees, a yellow flowering tree, palm, banana plant, cactus, dead tree), 10 bushes, grass tufts, reeds and rocks (some with snow), 12 farm and roadside models (small farmhouses, barn, water tower, farm gate, wooden utility pole, narrow bridge and water crossing warning signs, grain silos, farm windmill and a country cabin), 7 road pieces (start and finish gantries, concrete, wooden and stone arch bridges, a dam and a stone retaining wall), 5 tunnel and railway pieces (a rock tunnel portal, railway track modules with wooden and concrete sleepers, a level crossing signal and a telegraph pole) and 12 village, mountain and jungle buildings (abandoned false-front general store and two-storey wooden bar, old wooden house and weathered barn, wooden water tower, mountain cabins with and without snow, stone shelters, mossy stone ruin, thatched hut and a stilt lookout post). Every model is a binary glTF 2.0 (`.glb`) file with 12 to 4650 triangles (most under 200, made for thousands of instanced copies), vertex colors with baked shading and small 64×64 textures. Units are meters, Y is up, the front faces +Z and the origin sits on the ground. Public domain (CC0 1.0).
-
-## Resumo
+## Summary
 
 | | |
 |---|---|
-| Modelos | 57: árvores (11) · arbustos, capim e pedras (10) · sítio e beira de estrada (12) · estrada, pontes e represa (7) · vilarejo, montanha e mata (12) · túnel e ferrovia (5) |
-| Formato | glTF 2.0 binário (`.glb`), texturas também em PNG |
-| Triângulos | 12 a 4.650 por modelo (média 747) |
-| Tamanho | 3,1 a 608,1 KB por arquivo, com as texturas embutidas |
-| Materiais | cor por vértice com sombreado assado; 8 texturas de 64×64 px em tons de cinza (lona, metal, madeira...) e as placas com texto |
-| Escala e eixos | metros, Y para cima, frente em +Z, origem no chão |
-| Catálogo legível por máquina | [`catalogo.json`](catalogo.json) |
-| Licença | domínio público, [CC0 1.0](LICENSE) |
+| Models | 57: trees (11) · bushes, grass and rocks (10) · farm and roadside (12) · road, bridges and dam (7) · village, mountain and jungle (12) · tunnel and railway (5) |
+| Format | binary glTF 2.0 (`.glb`), textures also as PNG |
+| Triangles | 12 to 4,650 per model (average 747) |
+| Size | 3.1 to 608.1 KB per file, with the textures embedded |
+| Materials | vertex color with baked shading; 8 grayscale 64×64 px textures (canvas, metal, wood...) and the signs with text |
+| Scale and axes | meters, Y up, front facing +Z, origin on the ground |
+| Machine-readable catalog | [`catalogo.json`](catalogo.json) |
+| License | public domain, [CC0 1.0](LICENSE) |
 
-## Árvores
+## Trees
 
-![Mosaico: árvores, 11 modelos low poly](docs/natureza-arvores.jpg)
+![Mosaic: trees, 11 low poly models](docs/natureza-arvores.jpg)
 
-Árvores de poucas dezenas a poucas centenas de triângulos, para florestas instanciadas: a copa é de poliedros facetados e a cor varia por peça.
+Trees of a few dozen to a few hundred triangles, for instanced forests: the crown is made of faceted polyhedra and the color varies per piece.
 
-| Prévia | Modelo | Descrição | Triângulos | Medidas | Tamanho |
+| Preview | Model | Description | Triangles | Dimensions | Size |
 |---|---|---|---|---|---|
-| <img src="previas/pinheiro.png" width="130" alt="Pinheiro, modelo low poly de natureza e beira de estrada: pinheiro de 11 m em cones empilhados"> | **Pinheiro**<br>[`pinheiro.glb`](modelos/pinheiro.glb) | Pinheiro de 11 m em cones empilhados | 66 | 6,4 m × 10,6 m × 6,3 m | 10,0 KB |
-| <img src="previas/pinheiro_alto.png" width="130" alt="Pinheiro alto, modelo low poly de natureza e beira de estrada: pinheiro escuro de 14 m"> | **Pinheiro alto**<br>[`pinheiro_alto.glb`](modelos/pinheiro_alto.glb) | Pinheiro escuro de 14 m | 66 | 8,2 m × 13,4 m × 8,0 m | 10,0 KB |
-| <img src="previas/pinheiro_com_neve.png" width="130" alt="Pinheiro com neve, modelo low poly de natureza e beira de estrada: pinheiro com neve nas pontas dos galhos"> | **Pinheiro com neve**<br>[`pinheiro_com_neve.glb`](modelos/pinheiro_com_neve.glb) | Pinheiro com neve nas pontas dos galhos | 94 | 5,9 m × 9,7 m × 5,7 m | 13,6 KB |
-| <img src="previas/arvore_folhosa.png" width="130" alt="Árvore folhosa, modelo low poly de natureza e beira de estrada: árvore de copa redonda de 8 m"> | **Árvore folhosa**<br>[`arvore_folhosa.glb`](modelos/arvore_folhosa.glb) | Árvore de copa redonda de 8 m | 104 | 4,1 m × 8,1 m × 4,1 m | 14,9 KB |
-| <img src="previas/arvore_folhosa_grande.png" width="130" alt="Árvore folhosa grande, modelo low poly de natureza e beira de estrada: árvore de copa larga de 9 m"> | **Árvore folhosa grande**<br>[`arvore_folhosa_grande.glb`](modelos/arvore_folhosa_grande.glb) | Árvore de copa larga de 9 m | 104 | 6,1 m × 8,4 m × 4,3 m | 14,9 KB |
-| <img src="previas/ipe_amarelo.png" width="130" alt="Ipê amarelo, modelo low poly de natureza e beira de estrada: árvore florida de copa amarela"> | **Ipê amarelo**<br>[`ipe_amarelo.glb`](modelos/ipe_amarelo.glb) | Árvore florida de copa amarela | 104 | 3,5 m × 7,3 m × 5,6 m | 14,9 KB |
-| <img src="previas/arvore_tropical.png" width="130" alt="Árvore tropical, modelo low poly de natureza e beira de estrada: árvore alta de copa verde-escura, 12 m"> | **Árvore tropical**<br>[`arvore_tropical.glb`](modelos/arvore_tropical.glb) | Árvore alta de copa verde-escura, 12 m | 104 | 6,9 m × 11,8 m × 6,5 m | 14,9 KB |
-| <img src="previas/palmeira_de_praia.png" width="130" alt="Palmeira, modelo low poly de natureza e beira de estrada: palmeira de tronco em gomos e leque de folhas"> | **Palmeira**<br>[`palmeira_de_praia.glb`](modelos/palmeira_de_praia.glb) | Palmeira de tronco em gomos e leque de folhas | 308 | 6,0 m × 8,7 m × 5,9 m | 41,2 KB |
-| <img src="previas/bananeira.png" width="130" alt="Bananeira, modelo low poly de natureza e beira de estrada: bananeira de seis folhas"> | **Bananeira**<br>[`bananeira.glb`](modelos/bananeira.glb) | Bananeira de seis folhas | 96 | 3,9 m × 3,4 m × 4,1 m | 13,8 KB |
-| <img src="previas/cacto.png" width="130" alt="Cacto, modelo low poly de natureza e beira de estrada: cacto de braços (deserto)"> | **Cacto**<br>[`cacto.glb`](modelos/cacto.glb) | Cacto de braços (deserto) | 208 | 2,4 m × 3,5 m × 72 cm | 28,2 KB |
-| <img src="previas/arvore_seca.png" width="130" alt="Árvore seca, modelo low poly de natureza e beira de estrada: tronco seco com galhos sem folhas"> | **Árvore seca**<br>[`arvore_seca.glb`](modelos/arvore_seca.glb) | Tronco seco com galhos sem folhas | 44 | 2,5 m × 4,8 m × 1,6 m | 7,2 KB |
+| <img src="previas/pinheiro.png" width="130" alt="Pine, low poly nature and roadside model: 11 m pine made of stacked cones"> | **Pine**<br>[`pinheiro.glb`](modelos/pinheiro.glb) | 11 m pine made of stacked cones | 66 | 6.4 m × 10.6 m × 6.3 m | 10.0 KB |
+| <img src="previas/pinheiro_alto.png" width="130" alt="Tall pine, low poly nature and roadside model: dark 14 m pine"> | **Tall pine**<br>[`pinheiro_alto.glb`](modelos/pinheiro_alto.glb) | Dark 14 m pine | 66 | 8.2 m × 13.4 m × 8.0 m | 10.0 KB |
+| <img src="previas/pinheiro_com_neve.png" width="130" alt="Snowy pine, low poly nature and roadside model: pine with snow on the branch tips"> | **Snowy pine**<br>[`pinheiro_com_neve.glb`](modelos/pinheiro_com_neve.glb) | Pine with snow on the branch tips | 94 | 5.9 m × 9.7 m × 5.7 m | 13.6 KB |
+| <img src="previas/arvore_folhosa.png" width="130" alt="Broadleaf tree, low poly nature and roadside model: 8 m tree with a round crown"> | **Broadleaf tree**<br>[`arvore_folhosa.glb`](modelos/arvore_folhosa.glb) | 8 m tree with a round crown | 104 | 4.1 m × 8.1 m × 4.1 m | 14.9 KB |
+| <img src="previas/arvore_folhosa_grande.png" width="130" alt="Large broadleaf tree, low poly nature and roadside model: 9 m tree with a wide crown"> | **Large broadleaf tree**<br>[`arvore_folhosa_grande.glb`](modelos/arvore_folhosa_grande.glb) | 9 m tree with a wide crown | 104 | 6.1 m × 8.4 m × 4.3 m | 14.9 KB |
+| <img src="previas/ipe_amarelo.png" width="130" alt="Yellow ipê, low poly nature and roadside model: flowering tree with a yellow crown"> | **Yellow ipê**<br>[`ipe_amarelo.glb`](modelos/ipe_amarelo.glb) | Flowering tree with a yellow crown | 104 | 3.5 m × 7.3 m × 5.6 m | 14.9 KB |
+| <img src="previas/arvore_tropical.png" width="130" alt="Tropical tree, low poly nature and roadside model: tall tree with a dark green crown, 12 m"> | **Tropical tree**<br>[`arvore_tropical.glb`](modelos/arvore_tropical.glb) | Tall tree with a dark green crown, 12 m | 104 | 6.9 m × 11.8 m × 6.5 m | 14.9 KB |
+| <img src="previas/palmeira_de_praia.png" width="130" alt="Palm tree, low poly nature and roadside model: palm tree with a segmented trunk and a fan of fronds"> | **Palm tree**<br>[`palmeira_de_praia.glb`](modelos/palmeira_de_praia.glb) | Palm tree with a segmented trunk and a fan of fronds | 308 | 6.0 m × 8.7 m × 5.9 m | 41.2 KB |
+| <img src="previas/bananeira.png" width="130" alt="Banana plant, low poly nature and roadside model: banana plant with six leaves"> | **Banana plant**<br>[`bananeira.glb`](modelos/bananeira.glb) | Banana plant with six leaves | 96 | 3.9 m × 3.4 m × 4.1 m | 13.8 KB |
+| <img src="previas/cacto.png" width="130" alt="Cactus, low poly nature and roadside model: cactus with arms (desert)"> | **Cactus**<br>[`cacto.glb`](modelos/cacto.glb) | Cactus with arms (desert) | 208 | 2.4 m × 3.5 m × 72 cm | 28.2 KB |
+| <img src="previas/arvore_seca.png" width="130" alt="Dead tree, low poly nature and roadside model: dry trunk with leafless branches"> | **Dead tree**<br>[`arvore_seca.glb`](modelos/arvore_seca.glb) | Dry trunk with leafless branches | 44 | 2.5 m × 4.8 m × 1.6 m | 7.2 KB |
 
-## Arbustos, capim e pedras
+## Bushes, grass and rocks
 
-![Mosaico: arbustos, capim e pedras, 10 modelos low poly](docs/natureza-arbustos-capim-e-pedras.jpg)
+![Mosaic: bushes, grass and rocks, 10 low poly models](docs/natureza-arbustos-capim-e-pedras.jpg)
 
-O miúdo da beira de estrada e da beira d'água. O capim tem 12 triângulos: dá para espalhar aos milhares.
+The small stuff of the roadside and the waterside. The grass has 12 triangles: you can scatter it by the thousands.
 
-| Prévia | Modelo | Descrição | Triângulos | Medidas | Tamanho |
+| Preview | Model | Description | Triangles | Dimensions | Size |
 |---|---|---|---|---|---|
-| <img src="previas/arbusto_verde.png" width="130" alt="Arbusto verde, modelo low poly de natureza e beira de estrada: moita arredondada"> | **Arbusto verde**<br>[`arbusto_verde.glb`](modelos/arbusto_verde.glb) | Moita arredondada | 40 | 1,9 m × 1,2 m × 1,5 m | 6,7 KB |
-| <img src="previas/arbusto_escuro.png" width="130" alt="Arbusto escuro, modelo low poly de natureza e beira de estrada: moita verde-escura"> | **Arbusto escuro**<br>[`arbusto_escuro.glb`](modelos/arbusto_escuro.glb) | Moita verde-escura | 40 | 1,9 m × 1,2 m × 1,5 m | 6,7 KB |
-| <img src="previas/arbusto_seco.png" width="130" alt="Arbusto seco, modelo low poly de natureza e beira de estrada: moita seca de cerrado e deserto"> | **Arbusto seco**<br>[`arbusto_seco.glb`](modelos/arbusto_seco.glb) | Moita seca de cerrado e deserto | 40 | 1,9 m × 1,2 m × 1,5 m | 6,7 KB |
-| <img src="previas/arbusto_com_neve.png" width="130" alt="Arbusto com neve, modelo low poly de natureza e beira de estrada: moita com neve por cima"> | **Arbusto com neve**<br>[`arbusto_com_neve.glb`](modelos/arbusto_com_neve.glb) | Moita com neve por cima | 60 | 1,9 m × 1,2 m × 1,5 m | 9,3 KB |
-| <img src="previas/capim_verde.png" width="130" alt="Capim verde, modelo low poly de natureza e beira de estrada: touceira de capim (12 triângulos)"> | **Capim verde**<br>[`capim_verde.glb`](modelos/capim_verde.glb) | Touceira de capim (12 triângulos) | 12 | 39 cm × 1,1 m × 55 cm | 3,1 KB |
-| <img src="previas/capim_seco.png" width="130" alt="Capim seco, modelo low poly de natureza e beira de estrada: touceira de capim seco"> | **Capim seco**<br>[`capim_seco.glb`](modelos/capim_seco.glb) | Touceira de capim seco | 12 | 39 cm × 1,1 m × 55 cm | 3,1 KB |
-| <img src="previas/junco.png" width="130" alt="Junco, modelo low poly de natureza e beira de estrada: juncos de beira d'água com as espigas"> | **Junco**<br>[`junco.glb`](modelos/junco.glb) | Juncos de beira d'água com as espigas | 48 | 48 cm × 1,7 m × 36 cm | 7,7 KB |
-| <img src="previas/pedra.png" width="130" alt="Pedra, modelo low poly de natureza e beira de estrada: pedra achatada"> | **Pedra**<br>[`pedra.glb`](modelos/pedra.glb) | Pedra achatada | 20 | 1,8 m × 95 cm × 1,4 m | 4,1 KB |
-| <img src="previas/pedra_grande.png" width="130" alt="Pedra grande, modelo low poly de natureza e beira de estrada: duas rochas grandes juntas"> | **Pedra grande**<br>[`pedra_grande.glb`](modelos/pedra_grande.glb) | Duas rochas grandes juntas | 40 | 4,6 m × 2,7 m × 3,7 m | 6,7 KB |
-| <img src="previas/pedra_com_neve.png" width="130" alt="Pedra com neve, modelo low poly de natureza e beira de estrada: pedra com neve por cima"> | **Pedra com neve**<br>[`pedra_com_neve.glb`](modelos/pedra_com_neve.glb) | Pedra com neve por cima | 40 | 1,8 m × 96 cm × 1,4 m | 6,7 KB |
+| <img src="previas/arbusto_verde.png" width="130" alt="Green bush, low poly nature and roadside model: rounded shrub"> | **Green bush**<br>[`arbusto_verde.glb`](modelos/arbusto_verde.glb) | Rounded shrub | 40 | 1.9 m × 1.2 m × 1.5 m | 6.7 KB |
+| <img src="previas/arbusto_escuro.png" width="130" alt="Dark bush, low poly nature and roadside model: dark green shrub"> | **Dark bush**<br>[`arbusto_escuro.glb`](modelos/arbusto_escuro.glb) | Dark green shrub | 40 | 1.9 m × 1.2 m × 1.5 m | 6.7 KB |
+| <img src="previas/arbusto_seco.png" width="130" alt="Dry bush, low poly nature and roadside model: dry shrub of the savanna and the desert"> | **Dry bush**<br>[`arbusto_seco.glb`](modelos/arbusto_seco.glb) | Dry shrub of the savanna and the desert | 40 | 1.9 m × 1.2 m × 1.5 m | 6.7 KB |
+| <img src="previas/arbusto_com_neve.png" width="130" alt="Snowy bush, low poly nature and roadside model: shrub with snow on top"> | **Snowy bush**<br>[`arbusto_com_neve.glb`](modelos/arbusto_com_neve.glb) | Shrub with snow on top | 60 | 1.9 m × 1.2 m × 1.5 m | 9.3 KB |
+| <img src="previas/capim_verde.png" width="130" alt="Green grass, low poly nature and roadside model: grass tuft (12 triangles)"> | **Green grass**<br>[`capim_verde.glb`](modelos/capim_verde.glb) | Grass tuft (12 triangles) | 12 | 39 cm × 1.1 m × 55 cm | 3.1 KB |
+| <img src="previas/capim_seco.png" width="130" alt="Dry grass, low poly nature and roadside model: dry grass tuft"> | **Dry grass**<br>[`capim_seco.glb`](modelos/capim_seco.glb) | Dry grass tuft | 12 | 39 cm × 1.1 m × 55 cm | 3.1 KB |
+| <img src="previas/junco.png" width="130" alt="Reeds, low poly nature and roadside model: waterside reeds with seed heads"> | **Reeds**<br>[`junco.glb`](modelos/junco.glb) | Waterside reeds with seed heads | 48 | 48 cm × 1.7 m × 36 cm | 7.7 KB |
+| <img src="previas/pedra.png" width="130" alt="Rock, low poly nature and roadside model: flattened rock"> | **Rock**<br>[`pedra.glb`](modelos/pedra.glb) | Flattened rock | 20 | 1.8 m × 95 cm × 1.4 m | 4.1 KB |
+| <img src="previas/pedra_grande.png" width="130" alt="Large rock, low poly nature and roadside model: two large boulders together"> | **Large rock**<br>[`pedra_grande.glb`](modelos/pedra_grande.glb) | Two large boulders together | 40 | 4.6 m × 2.7 m × 3.7 m | 6.7 KB |
+| <img src="previas/pedra_com_neve.png" width="130" alt="Snowy rock, low poly nature and roadside model: rock with snow on top"> | **Snowy rock**<br>[`pedra_com_neve.glb`](modelos/pedra_com_neve.glb) | Rock with snow on top | 40 | 1.8 m × 96 cm × 1.4 m | 6.7 KB |
 
-## Sítio e beira de estrada
+## Farm and roadside
 
-![Mosaico: sítio e beira de estrada, 12 modelos low poly](docs/natureza-sitio-e-beira-de-estrada.jpg)
+![Mosaic: farm and roadside, 12 low poly models](docs/natureza-sitio-e-beira-de-estrada.jpg)
 
-As construções dos sítios do mundo aberto e as placas que avisam das pontes estreitas e dos vaus. As casinhas, o celeiro e a cabana de campo têm uma fundação de pedra que desce abaixo do chão, para assentar em terreno irregular. As pás do cata-vento são uma malha à parte, para girar em volta do eixo Z que passa pelo cubo (y = 10,6 m, z = 0,6 m).
+The farm buildings of the open world and the signs that warn of narrow bridges and fords. The small farmhouses, the barn and the country cabin have a stone foundation that reaches below the ground, to sit on uneven terrain. The windmill blades are a separate mesh, to rotate around the Z axis that passes through the hub (y = 10.6 m, z = 0.6 m).
 
-| Prévia | Modelo | Descrição | Triângulos | Medidas | Tamanho |
+| Preview | Model | Description | Triangles | Dimensions | Size |
 |---|---|---|---|---|---|
-| <img src="previas/casinha_de_sitio.png" width="130" alt="Casinha de sítio, modelo low poly de natureza e beira de estrada: casa de sítio com telhado de duas águas e chaminé"> | **Casinha de sítio**<br>[`casinha_de_sitio.glb`](modelos/casinha_de_sitio.glb) | Casa de sítio com telhado de duas águas e chaminé | 92 | 6,8 m × 5,8 m × 5,8 m | 13,3 KB |
-| <img src="previas/casinha_azul.png" width="130" alt="Casinha azul, modelo low poly de natureza e beira de estrada: a mesma casinha em azul"> | **Casinha azul**<br>[`casinha_azul.glb`](modelos/casinha_azul.glb) | A mesma casinha em azul | 92 | 6,8 m × 5,8 m × 5,8 m | 13,3 KB |
-| <img src="previas/celeiro.png" width="130" alt="Celeiro, modelo low poly de natureza e beira de estrada: celeiro vermelho de madeira com telhado de chapa"> | **Celeiro**<br>[`celeiro.glb`](modelos/celeiro.glb) | Celeiro vermelho de madeira com telhado de chapa | 112 | 10,6 m × 8,4 m × 8,8 m | 21,6 KB |
-| <img src="previas/caixa_dagua.png" width="130" alt="Caixa-d'água, modelo low poly de natureza e beira de estrada: caixa-d'água azul sobre torre de quatro pés"> | **Caixa-d'água**<br>[`caixa_dagua.glb`](modelos/caixa_dagua.glb) | Caixa-d'água azul sobre torre de quatro pés | 112 | 2,6 m × 9,4 m × 2,8 m | 15,9 KB |
-| <img src="previas/porteira.png" width="130" alt="Porteira, modelo low poly de natureza e beira de estrada: porteira de madeira aberta entre dois mourões"> | **Porteira**<br>[`porteira.glb`](modelos/porteira.glb) | Porteira de madeira aberta entre dois mourões | 96 | 4,8 m × 2,2 m × 4,2 m | 16,7 KB |
-| <img src="previas/poste_de_madeira.png" width="130" alt="Poste de luz de madeira, modelo low poly de natureza e beira de estrada: poste rural com cruzeta e isoladores"> | **Poste de luz de madeira**<br>[`poste_de_madeira.glb`](modelos/poste_de_madeira.glb) | Poste rural com cruzeta e isoladores | 96 | 1,8 m × 8,6 m × 30 cm | 17,9 KB |
-| <img src="previas/placa_ponte_estreita.png" width="130" alt="Placa de ponte estreita, modelo low poly de natureza e beira de estrada: placa de advertência em losango: ponte estreita"> | **Placa de ponte estreita**<br>[`placa_ponte_estreita.glb`](modelos/placa_ponte_estreita.glb) | Placa de advertência em losango: ponte estreita | 120 | 1,3 m × 2,9 m × 14 cm | 16,9 KB |
-| <img src="previas/placa_vau.png" width="130" alt="Placa de vau, modelo low poly de natureza e beira de estrada: placa de advertência em losango: pista alagada (vau)"> | **Placa de vau**<br>[`placa_vau.glb`](modelos/placa_vau.glb) | Placa de advertência em losango: pista alagada (vau) | 168 | 1,3 m × 2,9 m × 14 cm | 23,1 KB |
-| <img src="previas/silo.png" width="130" alt="Silo metálico, modelo low poly de natureza e beira de estrada: silo de chapa galvanizada com cintas, teto cônico, respiro, escada com gaiola e bica de descarga"> | **Silo metálico**<br>[`silo.glb`](modelos/silo.glb) | Silo de chapa galvanizada com cintas, teto cônico, respiro, escada com gaiola e bica de descarga | 1.200 | 6,7 m × 12,6 m × 6,7 m | 158,2 KB |
-| <img src="previas/silo_par.png" width="130" alt="Par de silos, modelo low poly de natureza e beira de estrada: dois silos com o elevador de grãos no meio e a esteira inclinada"> | **Par de silos**<br>[`silo_par.glb`](modelos/silo_par.glb) | Dois silos com o elevador de grãos no meio e a esteira inclinada | 2.482 | 13,1 m × 13,8 m × 11,3 m | 323,4 KB |
-| <img src="previas/moinho_de_vento.png" width="130" alt="Cata-vento de fazenda, modelo low poly de natureza e beira de estrada: cata-vento de bomba d'água em torre treliçada, 16 pás, leme e bebedouro redondo"> | **Cata-vento de fazenda**<br>[`moinho_de_vento.glb`](modelos/moinho_de_vento.glb) | Cata-vento de bomba d'água em torre treliçada, 16 pás, leme e bebedouro redondo | 1.712 | 6,3 m × 13,0 m × 6,8 m | 229,6 KB |
-| <img src="previas/cabana_de_campo.png" width="130" alt="Cabana de campo, modelo low poly de natureza e beira de estrada: cabana de madeira com varanda coberta, telhado de chapa verde, chaminé de pedra e lenha"> | **Cabana de campo**<br>[`cabana_de_campo.glb`](modelos/cabana_de_campo.glb) | Cabana de madeira com varanda coberta, telhado de chapa verde, chaminé de pedra e lenha | 2.310 | 8,2 m × 7,2 m × 9,0 m | 308,3 KB |
+| <img src="previas/casinha_de_sitio.png" width="130" alt="Small farmhouse, low poly nature and roadside model: farmhouse with a gable roof and a chimney"> | **Small farmhouse**<br>[`casinha_de_sitio.glb`](modelos/casinha_de_sitio.glb) | Farmhouse with a gable roof and a chimney | 92 | 6.8 m × 5.8 m × 5.8 m | 13.3 KB |
+| <img src="previas/casinha_azul.png" width="130" alt="Blue small house, low poly nature and roadside model: the same small house in blue"> | **Blue small house**<br>[`casinha_azul.glb`](modelos/casinha_azul.glb) | The same small house in blue | 92 | 6.8 m × 5.8 m × 5.8 m | 13.3 KB |
+| <img src="previas/celeiro.png" width="130" alt="Barn, low poly nature and roadside model: red wooden barn with a sheet-metal roof"> | **Barn**<br>[`celeiro.glb`](modelos/celeiro.glb) | Red wooden barn with a sheet-metal roof | 112 | 10.6 m × 8.4 m × 8.8 m | 21.6 KB |
+| <img src="previas/caixa_dagua.png" width="130" alt="Water tank, low poly nature and roadside model: blue water tank on a four-legged tower"> | **Water tank**<br>[`caixa_dagua.glb`](modelos/caixa_dagua.glb) | Blue water tank on a four-legged tower | 112 | 2.6 m × 9.4 m × 2.8 m | 15.9 KB |
+| <img src="previas/porteira.png" width="130" alt="Farm gate, low poly nature and roadside model: open wooden farm gate between two fence posts"> | **Farm gate**<br>[`porteira.glb`](modelos/porteira.glb) | Open wooden farm gate between two fence posts | 96 | 4.8 m × 2.2 m × 4.2 m | 16.7 KB |
+| <img src="previas/poste_de_madeira.png" width="130" alt="Wooden utility pole, low poly nature and roadside model: rural pole with a crossarm and insulators"> | **Wooden utility pole**<br>[`poste_de_madeira.glb`](modelos/poste_de_madeira.glb) | Rural pole with a crossarm and insulators | 96 | 1.8 m × 8.6 m × 30 cm | 17.9 KB |
+| <img src="previas/placa_ponte_estreita.png" width="130" alt="Narrow bridge sign, low poly nature and roadside model: diamond-shaped warning sign: narrow bridge"> | **Narrow bridge sign**<br>[`placa_ponte_estreita.glb`](modelos/placa_ponte_estreita.glb) | Diamond-shaped warning sign: narrow bridge | 120 | 1.3 m × 2.9 m × 14 cm | 16.9 KB |
+| <img src="previas/placa_vau.png" width="130" alt="Ford sign, low poly nature and roadside model: diamond-shaped warning sign: flooded road (ford)"> | **Ford sign**<br>[`placa_vau.glb`](modelos/placa_vau.glb) | Diamond-shaped warning sign: flooded road (ford) | 168 | 1.3 m × 2.9 m × 14 cm | 23.1 KB |
+| <img src="previas/silo.png" width="130" alt="Metal silo, low poly nature and roadside model: galvanized sheet silo with bands, conical roof, vent, caged ladder and discharge chute"> | **Metal silo**<br>[`silo.glb`](modelos/silo.glb) | Galvanized sheet silo with bands, conical roof, vent, caged ladder and discharge chute | 1,200 | 6.7 m × 12.6 m × 6.7 m | 158.2 KB |
+| <img src="previas/silo_par.png" width="130" alt="Pair of silos, low poly nature and roadside model: two silos with the grain elevator in the middle and the sloped conveyor"> | **Pair of silos**<br>[`silo_par.glb`](modelos/silo_par.glb) | Two silos with the grain elevator in the middle and the sloped conveyor | 2,482 | 13.1 m × 13.8 m × 11.3 m | 323.4 KB |
+| <img src="previas/moinho_de_vento.png" width="130" alt="Farm windmill, low poly nature and roadside model: water pump windmill on a lattice tower, 16 blades, tail vane and round trough"> | **Farm windmill**<br>[`moinho_de_vento.glb`](modelos/moinho_de_vento.glb) | Water pump windmill on a lattice tower, 16 blades, tail vane and round trough | 1,712 | 6.3 m × 13.0 m × 6.8 m | 229.6 KB |
+| <img src="previas/cabana_de_campo.png" width="130" alt="Country cabin, low poly nature and roadside model: wooden cabin with a covered porch, green sheet-metal roof, stone chimney and firewood"> | **Country cabin**<br>[`cabana_de_campo.glb`](modelos/cabana_de_campo.glb) | Wooden cabin with a covered porch, green sheet-metal roof, stone chimney and firewood | 2,310 | 8.2 m × 7.2 m × 9.0 m | 308.3 KB |
 
-## Estrada, pontes e represa
+## Road, bridges and dam
 
-![Mosaico: estrada, pontes e represa, 7 modelos low poly](docs/natureza-estrada-pontes-e-represa.jpg)
+![Mosaic: road, bridges and dam, 7 low poly models](docs/natureza-estrada-pontes-e-represa.jpg)
 
-Pórticos de largada e chegada dos estágios (a estrada passa entre as torres, em Z), pontes desenhadas sobre uma estrada reta (o piso da pista não vem junto: o tabuleiro fica 3 cm abaixo dela, com a origem na altura da pista e os pilares descendo até o leito do rio), a barragem de concreto com a casa de controle, a ponte de pedra em arco (vão em X, para valas e riachos estreitos) e o módulo de 6 m do muro de contenção (no jogo vai em fileira no pé dos barrancos, esticado na altura).
+Start and finish gantries for the stages (the road passes between the towers, along Z), bridges designed over a straight road (the road surface does not come with them: the deck sits 3 cm below it, with the origin at road level and the piers going down to the riverbed), the concrete dam with the control house, the stone arch bridge (span along X, for ditches and narrow streams) and the 6 m retaining wall module (in the game it goes in a row at the foot of embankments, stretched in height).
 
-| Prévia | Modelo | Descrição | Triângulos | Medidas | Tamanho |
+| Preview | Model | Description | Triangles | Dimensions | Size |
 |---|---|---|---|---|---|
-| <img src="previas/portico_de_largada.png" width="130" alt="Pórtico de largada, modelo low poly de natureza e beira de estrada: pórtico de treliça azul com faixa largada, refletores e bandeirinhas (estrada de 10,4 m)"> | **Pórtico de largada**<br>[`portico_de_largada.glb`](modelos/portico_de_largada.glb) | Pórtico de treliça azul com faixa LARGADA, refletores e bandeirinhas (estrada de 10,4 m) | 3.060 | 11,5 m × 7,3 m × 1,1 m | 425,6 KB |
-| <img src="previas/portico_de_chegada.png" width="130" alt="Pórtico de chegada, modelo low poly de natureza e beira de estrada: pórtico de treliça vermelho com faixa chegada"> | **Pórtico de chegada**<br>[`portico_de_chegada.glb`](modelos/portico_de_chegada.glb) | Pórtico de treliça vermelho com faixa CHEGADA | 3.060 | 11,5 m × 7,3 m × 1,1 m | 426,6 KB |
-| <img src="previas/ponte_de_concreto.png" width="130" alt="Ponte de concreto, modelo low poly de natureza e beira de estrada: ponte de 28 m: tabuleiro, muretas, pilares e cabeceiras (pista de 8,4 m)"> | **Ponte de concreto**<br>[`ponte_de_concreto.glb`](modelos/ponte_de_concreto.glb) | Ponte de 28 m: tabuleiro, muretas, pilares e cabeceiras (pista de 8,4 m) | 552 | 10,0 m × 6,7 m × 32,2 m | 72,6 KB |
-| <img src="previas/ponte_de_madeira.png" width="130" alt="Ponte de madeira, modelo low poly de natureza e beira de estrada: ponte de 20 m: tábuas, guarda-corpo de madeira, pilares roliços (pista de 6,4 m)"> | **Ponte de madeira**<br>[`ponte_de_madeira.glb`](modelos/ponte_de_madeira.glb) | Ponte de 20 m: tábuas, guarda-corpo de madeira, pilares roliços (pista de 6,4 m) | 792 | 8,0 m × 6,5 m × 24,2 m | 107,5 KB |
-| <img src="previas/barragem.png" width="130" alt="Barragem, modelo low poly de natureza e beira de estrada: barragem de concreto de 36 m com mureta e casa de controle"> | **Barragem**<br>[`barragem.glb`](modelos/barragem.glb) | Barragem de concreto de 36 m com mureta e casa de controle | 56 | 36,0 m × 11,5 m × 7,3 m | 8,5 KB |
-| <img src="previas/ponte_de_pedra.png" width="130" alt="Ponte de pedra em arco, modelo low poly de natureza e beira de estrada: pontilhão de pedra de 13 m com um arco de 5 m, aduelas, parapeitos e musgo"> | **Ponte de pedra em arco**<br>[`ponte_de_pedra.glb`](modelos/ponte_de_pedra.glb) | Pontilhão de pedra de 13 m com um arco de 5 m, aduelas, parapeitos e musgo | 732 | 13,2 m × 4,7 m × 3,6 m | 99,1 KB |
-| <img src="previas/muro_de_contencao.png" width="130" alt="Muro de contenção, modelo low poly de natureza e beira de estrada: módulo de 6 m de muro de pedra empilhada para barrancos, com pedras de capa e drenos"> | **Muro de contenção**<br>[`muro_de_contencao.glb`](modelos/muro_de_contencao.glb) | Módulo de 6 m de muro de pedra empilhada para barrancos, com pedras de capa e drenos | 352 | 6,0 m × 3,4 m × 1,2 m | 50,1 KB |
+| <img src="previas/portico_de_largada.png" width="130" alt="Start gantry, low poly nature and roadside model: blue truss gantry with a start banner, floodlights and pennants (10.4 m road)"> | **Start gantry**<br>[`portico_de_largada.glb`](modelos/portico_de_largada.glb) | Blue truss gantry with a LARGADA (start) banner, floodlights and pennants (10.4 m road) | 3,060 | 11.5 m × 7.3 m × 1.1 m | 425.6 KB |
+| <img src="previas/portico_de_chegada.png" width="130" alt="Finish gantry, low poly nature and roadside model: red truss gantry with a finish banner"> | **Finish gantry**<br>[`portico_de_chegada.glb`](modelos/portico_de_chegada.glb) | Red truss gantry with a CHEGADA (finish) banner | 3,060 | 11.5 m × 7.3 m × 1.1 m | 426.6 KB |
+| <img src="previas/ponte_de_concreto.png" width="130" alt="Concrete bridge, low poly nature and roadside model: 28 m bridge: deck, parapets, piers and abutments (8.4 m roadway)"> | **Concrete bridge**<br>[`ponte_de_concreto.glb`](modelos/ponte_de_concreto.glb) | 28 m bridge: deck, parapets, piers and abutments (8.4 m roadway) | 552 | 10.0 m × 6.7 m × 32.2 m | 72.6 KB |
+| <img src="previas/ponte_de_madeira.png" width="130" alt="Wooden bridge, low poly nature and roadside model: 20 m bridge: planks, wooden railing, round-log piers (6.4 m roadway)"> | **Wooden bridge**<br>[`ponte_de_madeira.glb`](modelos/ponte_de_madeira.glb) | 20 m bridge: planks, wooden railing, round-log piers (6.4 m roadway) | 792 | 8.0 m × 6.5 m × 24.2 m | 107.5 KB |
+| <img src="previas/barragem.png" width="130" alt="Dam, low poly nature and roadside model: 36 m concrete dam with a parapet and a control house"> | **Dam**<br>[`barragem.glb`](modelos/barragem.glb) | 36 m concrete dam with a parapet and a control house | 56 | 36.0 m × 11.5 m × 7.3 m | 8.5 KB |
+| <img src="previas/ponte_de_pedra.png" width="130" alt="Stone arch bridge, low poly nature and roadside model: 13 m stone culvert bridge with a 5 m arch, voussoirs, parapets and moss"> | **Stone arch bridge**<br>[`ponte_de_pedra.glb`](modelos/ponte_de_pedra.glb) | 13 m stone culvert bridge with a 5 m arch, voussoirs, parapets and moss | 732 | 13.2 m × 4.7 m × 3.6 m | 99.1 KB |
+| <img src="previas/muro_de_contencao.png" width="130" alt="Retaining wall, low poly nature and roadside model: 6 m module of dry-stacked stone wall for embankments, with capstones and drains"> | **Retaining wall**<br>[`muro_de_contencao.glb`](modelos/muro_de_contencao.glb) | 6 m module of dry-stacked stone wall for embankments, with capstones and drains | 352 | 6.0 m × 3.4 m × 1.2 m | 50.1 KB |
 
-## Vilarejo, montanha e mata
+## Village, mountain and jungle
 
-![Mosaico: vilarejo, montanha e mata, 12 modelos low poly](docs/natureza-vilarejo-montanha-e-mata.jpg)
+![Mosaic: village, mountain and jungle, 12 low poly models](docs/natureza-vilarejo-montanha-e-mata.jpg)
 
-Construções dos estágios e do mundo aberto por bioma: o vilarejo abandonado de madeira do deserto, as cabanas e abrigos das serras e da tundra e as ruínas e coberturas de palha da mata tropical. As que assentam em terreno irregular têm uma fundação de pedra que desce 1,9 m abaixo do chão; as placas das fachadas vêm em branco.
+Buildings of the stages and the open world by biome: the abandoned wooden village of the desert, the cabins and shelters of the mountains and the tundra, and the ruins and thatched roofs of the tropical jungle. The ones that sit on uneven terrain have a stone foundation that reaches 1.9 m below the ground; the facade signs come blank.
 
-| Prévia | Modelo | Descrição | Triângulos | Medidas | Tamanho |
+| Preview | Model | Description | Triangles | Dimensions | Size |
 |---|---|---|---|---|---|
-| <img src="previas/armazem_velho.png" width="130" alt="Armazém velho, modelo low poly de natureza e beira de estrada: armazém abandonado de madeira com fachada falsa alta, vitrines, placa em branco e varanda coberta"> | **Armazém velho**<br>[`armazem_velho.glb`](modelos/armazem_velho.glb) | Armazém abandonado de madeira com fachada falsa alta, vitrines, placa em branco e varanda coberta | 1.684 | 8,0 m × 8,8 m × 13,8 m | 227,6 KB |
-| <img src="previas/saloon_velho.png" width="130" alt="Bar velho de dois andares, modelo low poly de natureza e beira de estrada: bar de madeira de dois andares com fachada em degraus, portas de vaivém, varanda e sacada com balaústres"> | **Bar velho de dois andares**<br>[`saloon_velho.glb`](modelos/saloon_velho.glb) | Bar de madeira de dois andares com fachada em degraus, portas de vaivém, varanda e sacada com balaústres | 3.560 | 9,7 m × 11,4 m × 16,1 m | 469,3 KB |
-| <img src="previas/casa_de_madeira_velha.png" width="130" alt="Casa de madeira velha, modelo low poly de natureza e beira de estrada: casinha de tábuas sobre toquinhos, telhado caído, janelas tapadas e porta entreaberta"> | **Casa de madeira velha**<br>[`casa_de_madeira_velha.glb`](modelos/casa_de_madeira_velha.glb) | Casinha de tábuas sobre toquinhos, telhado caído, janelas tapadas e porta entreaberta | 676 | 6,6 m × 6,5 m × 7,2 m | 96,5 KB |
-| <img src="previas/celeiro_seco.png" width="130" alt="Celeiro de tábuas desbotadas, modelo low poly de natureza e beira de estrada: celeiro de telhado de duas inclinações, portão com x, porta do palheiro e frestas"> | **Celeiro de tábuas desbotadas**<br>[`celeiro_seco.glb`](modelos/celeiro_seco.glb) | Celeiro de telhado de duas inclinações, portão com X, porta do palheiro e frestas | 1.054 | 9,8 m × 9,4 m × 13,8 m | 149,8 KB |
-| <img src="previas/torre_dagua_madeira.png" width="130" alt="Torre d'água de madeira, modelo low poly de natureza e beira de estrada: tanque de aduelas com cintas de ferro sobre torre de pernas contraventadas, bica e escada"> | **Torre d'água de madeira**<br>[`torre_dagua_madeira.glb`](modelos/torre_dagua_madeira.glb) | Tanque de aduelas com cintas de ferro sobre torre de pernas contraventadas, bica e escada | 1.486 | 4,7 m × 12,1 m × 6,5 m | 199,1 KB |
-| <img src="previas/cabana_alpina.png" width="130" alt="Cabana de montanha, modelo low poly de natureza e beira de estrada: cabana de pedra e madeira de telhado íngreme, sacada na empena, venezianas, chaminé e lenha"> | **Cabana de montanha**<br>[`cabana_alpina.glb`](modelos/cabana_alpina.glb) | Cabana de pedra e madeira de telhado íngreme, sacada na empena, venezianas, chaminé e lenha | 4.202 | 9,5 m × 11,8 m × 8,4 m | 550,3 KB |
-| <img src="previas/cabana_alpina_neve.png" width="130" alt="Cabana de montanha com neve, modelo low poly de natureza e beira de estrada: a mesma cabana com neve no telhado, na sacada e montes no pé das paredes"> | **Cabana de montanha com neve**<br>[`cabana_alpina_neve.glb`](modelos/cabana_alpina_neve.glb) | A mesma cabana com neve no telhado, na sacada e montes no pé das paredes | 4.650 | 10,2 m × 11,8 m × 8,9 m | 608,1 KB |
-| <img src="previas/abrigo_de_pedra.png" width="130" alt="Abrigo de pedra, modelo low poly de natureza e beira de estrada: abrigo de paredes grossas, telhado de lajes, porta baixa, banco e marco de pedras"> | **Abrigo de pedra**<br>[`abrigo_de_pedra.glb`](modelos/abrigo_de_pedra.glb) | Abrigo de paredes grossas, telhado de lajes, porta baixa, banco e marco de pedras | 784 | 6,1 m × 5,0 m × 4,8 m | 109,7 KB |
-| <img src="previas/abrigo_de_pedra_neve.png" width="130" alt="Abrigo de pedra com neve, modelo low poly de natureza e beira de estrada: o mesmo abrigo coberto de neve"> | **Abrigo de pedra com neve**<br>[`abrigo_de_pedra_neve.glb`](modelos/abrigo_de_pedra_neve.glb) | O mesmo abrigo coberto de neve | 1.068 | 7,7 m × 5,2 m × 5,6 m | 146,4 KB |
-| <img src="previas/ruina_de_pedra.png" width="130" alt="Ruína de pedra, modelo low poly de natureza e beira de estrada: muro quebrado de blocos com musgo, arco antigo de aduelas, blocos caídos e cipós"> | **Ruína de pedra**<br>[`ruina_de_pedra.glb`](modelos/ruina_de_pedra.glb) | Muro quebrado de blocos com musgo, arco antigo de aduelas, blocos caídos e cipós | 1.024 | 8,5 m × 5,1 m × 5,8 m | 133,4 KB |
-| <img src="previas/cabana_de_palha.png" width="130" alt="Cabana de palha, modelo low poly de natureza e beira de estrada: cobertura aberta de quatro águas em palha sobre esteios roliços, piso de tábuas, mesa, bancos e rede"> | **Cabana de palha**<br>[`cabana_de_palha.glb`](modelos/cabana_de_palha.glb) | Cobertura aberta de quatro águas em palha sobre esteios roliços, piso de tábuas, mesa, bancos e rede | 480 | 5,6 m × 6,0 m × 5,6 m | 77,8 KB |
-| <img src="previas/posto_avancado.png" width="130" alt="Posto avançado, modelo low poly de natureza e beira de estrada: plataforma de madeira sobre palafitas com escada, guarda-corpo, telhado de palha, caixotes e lampião"> | **Posto avançado**<br>[`posto_avancado.glb`](modelos/posto_avancado.glb) | Plataforma de madeira sobre palafitas com escada, guarda-corpo, telhado de palha, caixotes e lampião | 922 | 6,0 m × 6,3 m × 6,4 m | 135,2 KB |
+| <img src="previas/armazem_velho.png" width="130" alt="Old general store, low poly nature and roadside model: abandoned wooden general store with a tall false front, display windows, blank sign and covered porch"> | **Old general store**<br>[`armazem_velho.glb`](modelos/armazem_velho.glb) | Abandoned wooden general store with a tall false front, display windows, blank sign and covered porch | 1,684 | 8.0 m × 8.8 m × 13.8 m | 227.6 KB |
+| <img src="previas/saloon_velho.png" width="130" alt="Old two-storey bar, low poly nature and roadside model: two-storey wooden bar with a stepped facade, swinging doors, porch and a balcony with balusters"> | **Old two-storey bar**<br>[`saloon_velho.glb`](modelos/saloon_velho.glb) | Two-storey wooden bar with a stepped facade, swinging doors, porch and a balcony with balusters | 3,560 | 9.7 m × 11.4 m × 16.1 m | 469.3 KB |
+| <img src="previas/casa_de_madeira_velha.png" width="130" alt="Old wooden house, low poly nature and roadside model: small plank house on stumps, collapsed roof, boarded-up windows and a half-open door"> | **Old wooden house**<br>[`casa_de_madeira_velha.glb`](modelos/casa_de_madeira_velha.glb) | Small plank house on stumps, collapsed roof, boarded-up windows and a half-open door | 676 | 6.6 m × 6.5 m × 7.2 m | 96.5 KB |
+| <img src="previas/celeiro_seco.png" width="130" alt="Weathered-board barn, low poly nature and roadside model: gambrel-roof barn, gate with an X, hayloft door and gaps"> | **Weathered-board barn**<br>[`celeiro_seco.glb`](modelos/celeiro_seco.glb) | Gambrel-roof barn, gate with an X, hayloft door and gaps | 1,054 | 9.8 m × 9.4 m × 13.8 m | 149.8 KB |
+| <img src="previas/torre_dagua_madeira.png" width="130" alt="Wooden water tower, low poly nature and roadside model: stave tank with iron bands on a braced-leg tower, spout and ladder"> | **Wooden water tower**<br>[`torre_dagua_madeira.glb`](modelos/torre_dagua_madeira.glb) | Stave tank with iron bands on a braced-leg tower, spout and ladder | 1,486 | 4.7 m × 12.1 m × 6.5 m | 199.1 KB |
+| <img src="previas/cabana_alpina.png" width="130" alt="Mountain cabin, low poly nature and roadside model: stone and wood cabin with a steep roof, gable balcony, shutters, chimney and firewood"> | **Mountain cabin**<br>[`cabana_alpina.glb`](modelos/cabana_alpina.glb) | Stone and wood cabin with a steep roof, gable balcony, shutters, chimney and firewood | 4,202 | 9.5 m × 11.8 m × 8.4 m | 550.3 KB |
+| <img src="previas/cabana_alpina_neve.png" width="130" alt="Snowy mountain cabin, low poly nature and roadside model: the same cabin with snow on the roof, on the balcony and in mounds at the foot of the walls"> | **Snowy mountain cabin**<br>[`cabana_alpina_neve.glb`](modelos/cabana_alpina_neve.glb) | The same cabin with snow on the roof, on the balcony and in mounds at the foot of the walls | 4,650 | 10.2 m × 11.8 m × 8.9 m | 608.1 KB |
+| <img src="previas/abrigo_de_pedra.png" width="130" alt="Stone shelter, low poly nature and roadside model: shelter with thick walls, slab roof, low door, bench and stone doorframe"> | **Stone shelter**<br>[`abrigo_de_pedra.glb`](modelos/abrigo_de_pedra.glb) | Shelter with thick walls, slab roof, low door, bench and stone doorframe | 784 | 6.1 m × 5.0 m × 4.8 m | 109.7 KB |
+| <img src="previas/abrigo_de_pedra_neve.png" width="130" alt="Snowy stone shelter, low poly nature and roadside model: the same shelter covered in snow"> | **Snowy stone shelter**<br>[`abrigo_de_pedra_neve.glb`](modelos/abrigo_de_pedra_neve.glb) | The same shelter covered in snow | 1,068 | 7.7 m × 5.2 m × 5.6 m | 146.4 KB |
+| <img src="previas/ruina_de_pedra.png" width="130" alt="Stone ruin, low poly nature and roadside model: broken wall of mossy blocks, old voussoir arch, fallen blocks and vines"> | **Stone ruin**<br>[`ruina_de_pedra.glb`](modelos/ruina_de_pedra.glb) | Broken wall of mossy blocks, old voussoir arch, fallen blocks and vines | 1,024 | 8.5 m × 5.1 m × 5.8 m | 133.4 KB |
+| <img src="previas/cabana_de_palha.png" width="130" alt="Thatched hut, low poly nature and roadside model: open hip roof of thatch on round-log posts, plank floor, table, benches and a hammock"> | **Thatched hut**<br>[`cabana_de_palha.glb`](modelos/cabana_de_palha.glb) | Open hip roof of thatch on round-log posts, plank floor, table, benches and a hammock | 480 | 5.6 m × 6.0 m × 5.6 m | 77.8 KB |
+| <img src="previas/posto_avancado.png" width="130" alt="Lookout post, low poly nature and roadside model: wooden platform on stilts with a ladder, railing, thatched roof, crates and a lantern"> | **Lookout post**<br>[`posto_avancado.glb`](modelos/posto_avancado.glb) | Wooden platform on stilts with a ladder, railing, thatched roof, crates and a lantern | 922 | 6.0 m × 6.3 m × 6.4 m | 135.2 KB |
 
-## Túnel e ferrovia
+## Tunnel and railway
 
-![Mosaico: túnel e ferrovia, 5 modelos low poly](docs/natureza-tunel-e-ferrovia.jpg)
+![Mosaic: tunnel and railway, 5 low poly models](docs/natureza-tunel-e-ferrovia.jpg)
 
-A boca do túnel na rocha dos estágios de montanha (a estrada entra em +Z pelo vão de 12 m) e a passagem de nível: módulos de linha reta de 6,2 m para emendar (lastro, dormentes e trilhos com bitola de 1,6 m), o sinal com a cruz de santo andré e as lanternas dos dois lados, e o poste de telégrafo que acompanha a linha.
+The tunnel portal in the rock of the mountain stages (the road enters along +Z through the 12 m opening) and the level crossing: 6.2 m straight track modules to chain together (ballast, sleepers and rails with a 1.6 m gauge), the signal with the saltire cross and the lamps on both sides, and the telegraph pole that follows the line.
 
-| Prévia | Modelo | Descrição | Triângulos | Medidas | Tamanho |
+| Preview | Model | Description | Triangles | Dimensions | Size |
 |---|---|---|---|---|---|
-| <img src="previas/boca_de_tunel.png" width="130" alt="Boca de túnel, modelo low poly de natureza e beira de estrada: boca de concreto com aduelas, cornija e muros de ala num bloco de rocha furado, com 12 m de galeria (vão de 12 m por 6,3 m)"> | **Boca de túnel**<br>[`boca_de_tunel.glb`](modelos/boca_de_tunel.glb) | Boca de concreto com aduelas, cornija e muros de ala num bloco de rocha furado, com 12 m de galeria (vão de 12 m por 6,3 m) | 860 | 24,3 m × 10,9 m × 17,2 m | 112,3 KB |
-| <img src="previas/modulo_de_trilho.png" width="130" alt="Módulo de trilho, modelo low poly de natureza e beira de estrada: 6,2 m de linha reta para emendar: lastro de brita, dormentes de madeira e dois trilhos (bitola de 1,6 m)"> | **Módulo de trilho**<br>[`modulo_de_trilho.glb`](modelos/modulo_de_trilho.glb) | 6,2 m de linha reta para emendar: lastro de brita, dormentes de madeira e dois trilhos (bitola de 1,6 m) | 174 | 4,4 m × 58 cm × 6,2 m | 29,9 KB |
-| <img src="previas/modulo_de_trilho_concreto.png" width="130" alt="Módulo de trilho com dormentes de concreto, modelo low poly de natureza e beira de estrada: o mesmo módulo de 6,2 m com dormentes de concreto"> | **Módulo de trilho com dormentes de concreto**<br>[`modulo_de_trilho_concreto.glb`](modelos/modulo_de_trilho_concreto.glb) | O mesmo módulo de 6,2 m com dormentes de concreto | 174 | 4,4 m × 58 cm × 6,2 m | 26,0 KB |
-| <img src="previas/sinal_passagem_de_nivel.png" width="130" alt="Sinal de passagem de nível, modelo low poly de natureza e beira de estrada: poste com cruz de santo andré, duas lanternas vermelhas de cada lado, caixa de comando e base de concreto"> | **Sinal de passagem de nível**<br>[`sinal_passagem_de_nivel.glb`](modelos/sinal_passagem_de_nivel.glb) | Poste com cruz de santo andré, duas lanternas vermelhas de cada lado, caixa de comando e base de concreto | 768 | 1,5 m × 4,3 m × 66 cm | 102,5 KB |
-| <img src="previas/poste_de_telegrafo.png" width="130" alt="Poste de telégrafo, modelo low poly de natureza e beira de estrada: poste de madeira de 6,6 m com cruzeta, mãos-francesas e quatro isoladores"> | **Poste de telégrafo**<br>[`poste_de_telegrafo.glb`](modelos/poste_de_telegrafo.glb) | Poste de madeira de 6,6 m com cruzeta, mãos-francesas e quatro isoladores | 152 | 1,7 m × 6,6 m × 27 cm | 25,1 KB |
+| <img src="previas/boca_de_tunel.png" width="130" alt="Tunnel portal, low poly nature and roadside model: concrete portal with voussoirs, cornice and wing walls in a pierced rock block, with 12 m of tunnel (12 m by 6.3 m opening)"> | **Tunnel portal**<br>[`boca_de_tunel.glb`](modelos/boca_de_tunel.glb) | Concrete portal with voussoirs, cornice and wing walls in a pierced rock block, with 12 m of tunnel (12 m by 6.3 m opening) | 860 | 24.3 m × 10.9 m × 17.2 m | 112.3 KB |
+| <img src="previas/modulo_de_trilho.png" width="130" alt="Track module, low poly nature and roadside model: 6.2 m of straight track to chain together: gravel ballast, wooden sleepers and two rails (1.6 m gauge)"> | **Track module**<br>[`modulo_de_trilho.glb`](modelos/modulo_de_trilho.glb) | 6.2 m of straight track to chain together: gravel ballast, wooden sleepers and two rails (1.6 m gauge) | 174 | 4.4 m × 58 cm × 6.2 m | 29.9 KB |
+| <img src="previas/modulo_de_trilho_concreto.png" width="130" alt="Track module with concrete sleepers, low poly nature and roadside model: the same 6.2 m module with concrete sleepers"> | **Track module with concrete sleepers**<br>[`modulo_de_trilho_concreto.glb`](modelos/modulo_de_trilho_concreto.glb) | The same 6.2 m module with concrete sleepers | 174 | 4.4 m × 58 cm × 6.2 m | 26.0 KB |
+| <img src="previas/sinal_passagem_de_nivel.png" width="130" alt="Level crossing signal, low poly nature and roadside model: pole with a saltire cross, two red lamps on each side, control box and concrete base"> | **Level crossing signal**<br>[`sinal_passagem_de_nivel.glb`](modelos/sinal_passagem_de_nivel.glb) | Pole with a saltire cross, two red lamps on each side, control box and concrete base | 768 | 1.5 m × 4.3 m × 66 cm | 102.5 KB |
+| <img src="previas/poste_de_telegrafo.png" width="130" alt="Telegraph pole, low poly nature and roadside model: 6.6 m wooden pole with a crossarm, braces and four insulators"> | **Telegraph pole**<br>[`poste_de_telegrafo.glb`](modelos/poste_de_telegrafo.glb) | 6.6 m wooden pole with a crossarm, braces and four insulators | 152 | 1.7 m × 6.6 m × 27 cm | 25.1 KB |
 
-## Pastas
+## Folders
 
-- `modelos/<id>.glb`: um modelo por arquivo.
-- `texturas/`: as 8 texturas de 64×64 px do kit (as mesmas que vão dentro dos `.glb`; as placas com texto ficam só dentro dos modelos).
-- `previas/<id>.png`: vista três-quartos de cada modelo.
-- `catalogo.json`: seções, modelos, descrições, medidas, triângulos, materiais e caminhos dos arquivos.
-- `docs/`: mosaico geral, mosaicos por seção e a capa.
+- `modelos/<id>.glb`: one model per file.
+- `texturas/`: the kit's 8 textures of 64×64 px (the same ones embedded in the `.glb` files; the signs with text exist only inside the models).
+- `previas/<id>.png`: three-quarter view of each model.
+- `catalogo.json`: sections, models, descriptions, dimensions, triangles, materials and file paths.
+- `docs/`: overall mosaic, section mosaics and the cover.
 
-## Como usar os modelos
+## How to use the models
 
-- Metros, eixo Y para cima, frente em +Z. A origem fica no chão, no pé da árvore, no centro da construção ou no eixo da estrada (pórticos e pontes).
-- As cores estão na cor por vértice (com a base escurecida perto do chão, como luz ambiente assada); as texturas são cinza e só dão o grão. Ligue a cor por vértice no material se o seu programa não ligar sozinho.
-- Para florestas grandes, desenhe cada modelo com instâncias (uma chamada de desenho por modelo) e varie giro e escala (0,8 a 1,3) por cópia.
-- Os pórticos têm a faixa com texto em português (LARGADA e CHEGADA) no material `placa`: troque a textura para traduzir.
+- Meters, Y axis up, front facing +Z. The origin sits on the ground, at the foot of the tree, at the center of the building or on the road axis (gantries and bridges).
+- The colors are stored as vertex color (with the base darkened near the ground, like baked ambient light); the textures are gray and only add grain. Turn on vertex color in the material if your program does not do it by itself.
+- For large forests, draw each model with instancing (one draw call per model) and vary rotation and scale (0.8 to 1.3) per copy.
+- The gantries have the banner with text in Portuguese (LARGADA and CHEGADA, "start" and "finish") in the `placa` material: swap the texture to translate it.
 
-Exemplo em JavaScript, com o carregador de glTF da sua biblioteca web 3D:
+Example in JavaScript, with the glTF loader of your 3D web library:
 
 ```js
 const pinheiro = (await carregadorGltf.loadAsync("modelos/pinheiro.glb")).scene;
@@ -160,31 +158,31 @@ for (let i = 0; i < 200; i++) {
 }
 ```
 
-## Perguntas frequentes
+## Frequently asked questions
 
-**Em que formato estão os modelos?**
-Em glTF 2.0 binário (`.glb`), um arquivo por modelo, com malha, materiais e texturas embutidos. As texturas do kit também estão soltas em PNG.
+**What format are the models in?**
+Binary glTF 2.0 (`.glb`), one file per model, with the mesh, materials and textures embedded. The kit's textures are also available as loose PNG files.
 
-**Posso importar em qualquer motor de jogo ou programa 3D?**
-Sim, em qualquer motor, biblioteca web ou editor 3D que leia glTF 2.0. A única extensão usada é a de material sem iluminação (luzes e placas), que todos os leitores de glTF conhecem.
+**Can I import them into any game engine or 3D program?**
+Yes, into any engine, web library or 3D editor that reads glTF 2.0. The only extension used is the unlit material one (lights and signs), which every glTF reader knows.
 
-**As pontes vêm com a estrada?**
-Não: só o tabuleiro, os guarda-corpos, os pilares e as cabeceiras. No jogo a pista passa por cima, como uma fita; ponha a sua estrada na altura y = 0 do modelo.
+**Do the bridges come with the road?**
+No: only the deck, the railings, the piers and the abutments. In the game the road surface runs over them, like a ribbon; put your road at the model's y = 0 height.
 
-**Posso usar num jogo comercial?**
-Sim. Os modelos estão em domínio público (CC0 1.0): use, modifique e redistribua sem pedir licença nem dar crédito. O crédito é bem-vindo (veja [`CITATION.cff`](CITATION.cff)).
+**Can I use them in a commercial game?**
+Yes. The models are in the public domain (CC0 1.0): use, modify and redistribute them without asking for permission or giving credit. Credit is welcome (see [`CITATION.cff`](CITATION.cff)).
 
-**Como foram feitos?**
-Por código: cada modelo é montado a partir de poliedros, cilindros, cones, caixas e perfis extrudados, com cor por vértice e texturas de 64 px desenhadas em canvas, pelo mesmo código que desenha o mundo aberto e os estágios no jogo. Cada arquivo foi exportado, aberto de novo e desenhado para conferir.
+**How were they made?**
+By code: each model is built from polyhedra, cylinders, cones, boxes and extruded profiles, with vertex color and 64 px textures drawn on a canvas, by the same code that draws the open world and the stages in the game. Every file was exported, opened again and rendered to check it.
 
-## Outras coleções do mesmo jogo
+## Other collections from the same game
 
-- [Frota de carros de rali](https://github.com/kayquer/scitizia-frota-64) · [Props quebráveis](https://github.com/kayquer/scitizia-props-64) · [Pessoas](https://github.com/kayquer/scitizia-pessoas-64) · [Rodas e pneus](https://github.com/kayquer/scitizia-rodas-64) · [Peças de carro](https://github.com/kayquer/scitizia-pecas-64) · [Cidade](https://github.com/kayquer/scitizia-cidade-64)
+- [Rally car fleet](https://github.com/kayquer/scitizia-frota-64) · [Breakable props](https://github.com/kayquer/scitizia-props-64) · [People](https://github.com/kayquer/scitizia-pessoas-64) · [Wheels and tires](https://github.com/kayquer/scitizia-rodas-64) · [Car parts](https://github.com/kayquer/scitizia-pecas-64) · [Town](https://github.com/kayquer/scitizia-cidade-64)
 
-## Licença
+## License
 
-[CC0 1.0 Universal](LICENSE): domínio público.
+[CC0 1.0 Universal](LICENSE): public domain.
 
-## Como citar
+## How to cite
 
-Os metadados de citação estão em [`CITATION.cff`](CITATION.cff).
+The citation metadata is in [`CITATION.cff`](CITATION.cff).
